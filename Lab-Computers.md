@@ -6,4 +6,4 @@ Key things to note:
 - `cmake` can be accessed via the `Developer Command Prompt` for Visual Studio.
   - it uses `cmd`. Use `cd /d H:` to change to the `H` drive.
 
-Currently running into 32 vs 64 bit issues.
+Currently works on comp 21
