@@ -21,6 +21,7 @@ CAT GAMEPLAY OBJECTIVE: hunt down mice
 MICE GAMEPLAY OBJECTIVE: bring item back
 If you’re killed with item, should it go back to spawn or stayed there?
 
+## Implementation
 ### Characters
 On Server
   - a PlayerState struct of their location
