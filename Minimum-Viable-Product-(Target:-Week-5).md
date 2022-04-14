@@ -1,22 +1,37 @@
-## Basic classes
-### Characters
-- Cat class
-- Mice class
-  - (Separate mouse classes: have them modular as some powerup rather than built too heavily in the Mice class)?
-- stats (speed)
-
-### GameBoard class
+## Minimum Viable Product
+- Cat 
+- Mice 
+- basic board
 - coords for where the maze is for collision?
 - respawn points
+-timer
 
-### Timer
-- keep track of game time
+### Gameplay
+Collisions - when cat collides with mouse, respawn, can’t go through walls
 
-## Gameplay objectives (focus after these basics^)
-### Mice tasks
-- bring item back to some goal?
-- 2+ mice standing on button? 
+Mice has cooldown before spawn - 3-5 seconds? Scale with game duration?
 
+Randomize *where* tasks are in the maze? Set a few spots where the mice/item can spawn and choose between those randomly? 3-5 random spawns are enough to keep the game interesting (Not *as* minimum, but something important to consider)
+### One Task for MVP
+Item from point A to point B
+Cheese to mouse hole?
+Taking UCSD Degree?
+
+CAT GAMEPLAY OBJECTIVE: hunt down mice
+MICE GAMEPLAY OBJECTIVE: bring item back
+If you’re killed with item, should it go back to spawn or stayed there?
+
+### Characters
+On Server
+  - a PlayerState struct of their location
+  - Who’s currently holding an item
+  - Who’s on cooldown, etc
+On Client
+  -handling input, what events there are, keystrokes to accomplish those events
+    - ex W is a MoveForward event
+    - Clicking on the item is a pickup event
+    - etc,but server actually performs/validates those actions are possible
+ 
 ## Packet Types (to Server)
 
 ### Client to Server
