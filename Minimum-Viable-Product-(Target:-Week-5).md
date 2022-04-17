@@ -24,6 +24,11 @@ If you’re killed with item, should it go back to spawn or stayed there?
 - Good idea: goes back to a *random* spawn?
 
 ## Implementation
+
+### Initialization
+- client 0 is cat, 1-3 are mice
+- client 0 start
+
 ### Characters
 On Server
   - a PlayerState struct of their location
