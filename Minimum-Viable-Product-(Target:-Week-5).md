@@ -35,6 +35,8 @@ On Client
     - ex W is a MoveForward event
     - Clicking on the item is a pickup event
     - etc,but server actually performs/validates those actions are possible
+
+Timer
  
 ## Packet Types (to Server)
 
