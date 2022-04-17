@@ -29,6 +29,7 @@ On Server
   - a PlayerState struct of their location
   - Who’s currently holding an item
   - Who’s on cooldown, etc
+
 On Client
   -handling input, what events there are, keystrokes to accomplish those events
     - ex W is a MoveForward event
