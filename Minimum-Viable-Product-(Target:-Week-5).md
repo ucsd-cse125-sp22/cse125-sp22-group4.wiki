@@ -19,7 +19,9 @@ Taking UCSD Degree?
 
 CAT GAMEPLAY OBJECTIVE: hunt down mice
 MICE GAMEPLAY OBJECTIVE: bring item back
+
 If you’re killed with item, should it go back to spawn or stayed there?
+- Good idea: goes back to a *random* spawn?
 
 ## Implementation
 ### Characters
