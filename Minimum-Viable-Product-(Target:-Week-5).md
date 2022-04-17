@@ -29,12 +29,13 @@ On Server
   - a PlayerState struct of their location
   - Who’s currently holding an item
   - Who’s on cooldown, etc
+  - Class speed, etc
 
 On Client
-  -handling input, what events there are, keystrokes to accomplish those events
-    - ex W is a MoveForward event
-    - Clicking on the item is a pickup event
-    - etc,but server actually performs/validates those actions are possible
+- handling input, what events there are, keystrokes to accomplish those events
+  - ex W is a MoveForward event
+  - Clicking on the item is a pickup event
+  - etc, but server actually performs/validates those actions are possible
 
 Timer
  
