@@ -11,6 +11,8 @@ Collisions - when cat collides with mouse, respawn, can’t go through walls
 
 Mice has cooldown before spawn - 3-5 seconds? Scale with game duration?
 
+for MVP - first person camera for everyone
+
 Randomize *where* tasks are in the maze? Set a few spots where the mice/item can spawn and choose between those randomly? 3-5 random spawns are enough to keep the game interesting (Not *as* minimum, but something important to consider)
 ### One Task for MVP
 Item from point A to point B
