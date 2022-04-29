@@ -97,7 +97,7 @@ In this example, the ground is flipped. By rotating it `180` degrees, we can hav
 
 Then, we can just assign colors in Blender. The shader in Blender is very powerful, but when export, it will convert its color to the parameters we specified above. Below, we create a material and mess with its parameters.
 
-|![Create Material](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/CreateMaterial.png) | ![BSDF](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/BSDF.png?) |
+|![Create Material](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/CreateMaterial.png) | ![BSDF](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/BSDF.png) |
 | --- | --- |
 
 The terms that really make a difference are those in red rectangle.
