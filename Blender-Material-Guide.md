@@ -100,7 +100,7 @@ Then, we can just assign colors in Blender. The shader in Blender is very powerf
 |![Create Material](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/CreateMaterial.png) | ![BSDF](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/BSDF.png) |
 | --- | --- |
 
-The terms that really make a difference are those in red rectangle.
+The terms that really make a difference are the following
 - Base color will just be `Kd` diffuse.
 - When metallic is $0$, `Ks` is just specular times base color.
 - When metallic nonzero and with perhaps specular tint, Blender will calculate the correct `Ks` with some ~~magic~~ math.
