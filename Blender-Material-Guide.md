@@ -113,7 +113,7 @@ Any way, we can now create materials in Blender. When we export `obj` file with 
 
 ![Export](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/ExportOBJ.png)
 
-## Texturing
+## Texture in Blender
 
 Now, I will briefly discuss how to texture the model. There are many online texture resources that can greatly enhance the visual result. Notice to view the material, you should select the material preview mode on the upper right corner.
 
