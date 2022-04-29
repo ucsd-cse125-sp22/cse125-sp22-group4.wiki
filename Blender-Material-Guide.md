@@ -97,7 +97,7 @@ In this example, the ground is flipped. By rotating it `180` degrees, we can hav
 
 Then, we can just assign colors in Blender. The shader in Blender is very powerful, but when export, it will convert its color to the parameters we specified above. Below, we create a material and mess with its parameters.
 
-|![Create Material](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/CreateMaterial.png) | ![BSDF](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/BSDF.png) |
+|![Create Material](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/CreateMaterial.png) | ![BSDF](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/BSDF.png?) |
 | --- | --- |
 
 The terms that really make a difference are those in red rectangle.
@@ -140,7 +140,7 @@ Normal map involves two steps. We first attach a "Normal Map" node to "Normal", 
 
 Above method will map a texture to a whole surface. However, in some circumstances, we may want to repeat the texture pattern.
 
-![Texture without Repetition](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/TextureNoRepeat.png)
+![Texture without Repetition](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/TextureNoRepeat.png?)
 
 For example, if a single texture occupies the whole ground, it will be enlarged too much. When we zoom in, the ground will be blurry. It is reasonable to have it repeated several times. This can be operated in the "UV Editing" tab in Blender.
 
