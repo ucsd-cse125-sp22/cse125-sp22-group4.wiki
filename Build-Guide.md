@@ -21,8 +21,4 @@ cmake ..
 - Select `Server` and `Client` as startup projects, and place `Server` before `Client`.  
     ![Startup Projects](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/newStartup2.png)
 
-- Go to Properties of target `Client`, go to Debugging, change working directory to `$(ProjectDir)/../..`
-    ![Working Dir](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/newWorkingDir1.png)
-    ![Working Dir](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/newWorkingDir2.png)
-
 - On the top menu, change compile option to `Release` and `x64`.
