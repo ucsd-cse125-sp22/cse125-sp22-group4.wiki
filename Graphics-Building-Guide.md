@@ -21,9 +21,8 @@ After above steps, you should get something like this in your build folder:
 ![Build Folder](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/BuildDir.png)
 Click the `GRAPHICS.sln` and you will have the project open in Visual Studio.
 
-In Visual Studio, you will need to select Client as the startup project, and make the root directory as the working directory.
+In Visual Studio, you will need to select Client as the startup project.
 ![Startup Project](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/StartupProject.png)
-![Working Directory](https://cdn.jsdelivr.net/gh/TonyZYT2000/ImageHost@master/WorkingDir.png)
 
 Finally, on the top menu, select compile options to `Release` and `x64`.
 
